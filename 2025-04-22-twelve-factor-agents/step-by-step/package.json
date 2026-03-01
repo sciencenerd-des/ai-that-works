@@ -16,7 +16,7 @@
   "dependencies": {
     "@boundaryml/baml": "^0.84.4",
     "baml": "^0.0.0",
-    "express": "^4.21.2",
+    "express": "^4.22.1",
     "tsx": "^4.15.0",
     "typescript": "^5.0.0"
   },
